@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sql-IBGE-export")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bcd7cbfdfd28eb7da29b6c466b4307b2fb0d19d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sql-IBGE-export")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sql-IBGE-export")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

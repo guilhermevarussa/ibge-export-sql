@@ -12,3 +12,4 @@ C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\refint\Sql-IBGE-
 C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.pdb
 C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.genruntimeconfig.cache
 C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\ref\Sql-IBGE-export.dll
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.sourcelink.json

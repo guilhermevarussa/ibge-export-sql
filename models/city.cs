@@ -2,10 +2,22 @@ namespace GeradorSqlEstados.Models;
 
 using System.Text.Json.Serialization;
 
-public class EstadoResumido
+public class UFResumida
 {
     [JsonPropertyName("id")]
     public int Id { get; set; }
+}
+
+public class MesoRegiao
+{
+    [JsonPropertyName("UF")]
+    public UFResumida UF { get; set; } = new UFResumida();
+}
+
+public class MicroRegiao
+{
+    [JsonPropertyName("mesorregiao")]
+    public MesoRegiao MesoRegiao { get; set; } = new MesoRegiao();
 }
 
 public class Cidade
@@ -16,6 +28,6 @@ public class Cidade
     [JsonPropertyName("nome")]
     public string Nome { get; set; } = string.Empty;
 
-    [JsonPropertyName("estado")]
-    public EstadoResumido Estado { get; set; } = new EstadoResumido();
+    [JsonPropertyName("microrregiao")]
+    public MicroRegiao MicroRegiao { get; set; } = new MicroRegiao();
 }

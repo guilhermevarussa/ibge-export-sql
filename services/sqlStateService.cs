@@ -1,4 +1,5 @@
-namespace SqlStateGenerator.Services;
+// CORREÇÃO: O namespace deve ser o do seu projeto
+namespace GeradorSqlEstados.Services;
 
 using System;
 using System.Collections.Generic;
@@ -6,6 +7,7 @@ using System.IO;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
+using GeradorSqlEstados.Models;
 using StateGenerator.Models;
 
 public class StateSqlService
@@ -27,14 +29,14 @@ public class StateSqlService
         }
 
         var sqlBuilder = new StringBuilder();
-        sqlBuilder.AppendLine("-- Script de inserção para states --");
+        sqlBuilder.AppendLine("-- Script de inserção para crecido.states --");
         sqlBuilder.AppendLine();
 
         foreach (var estado in estados)
         {
             string safeNome = estado.Nome.Replace("'", "''");
             sqlBuilder.AppendFormat(
-                "INSERT INTO states (id, nome, uf) VALUES ({0}, '{1}', '{2}');\n",
+                "INSERT INTO crecido.states (stateId, nome, uf) VALUES ({0}, '{1}', '{2}');\n",
                 estado.Id,
                 safeNome,
                 estado.Sigla

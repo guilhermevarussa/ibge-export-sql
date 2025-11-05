@@ -1,8 +1,7 @@
 ﻿using System;
 using System.IO;
 using System.Threading.Tasks;
-using CitySqlGenerator.Services;
-using SqlStateGenerator.Services; // Importa todos os nossos serviços
+using GeradorSqlEstados.Services;
 
 public class Program
 {
@@ -21,6 +20,13 @@ public class Program
             string stateJsonInput = Path.Combine(inputDirectory, "response-state.json");
             string stateSqlOutput = Path.Combine(outputDirectory, "inserts_estados.sql");
 
+            if (!File.Exists(stateJsonInput))
+            {
+                throw new FileNotFoundException(
+                    $"[Estados] Arquivo não encontrado: {stateJsonInput}"
+                );
+            }
+
             await stateService.GenerateStateInsertsAsync(stateJsonInput, stateSqlOutput);
             Console.WriteLine("---------------------------------");
 
@@ -29,6 +35,15 @@ public class Program
 
             string cityJsonInput = Path.Combine(inputDirectory, "response-city.json");
             string citySqlOutput = Path.Combine(outputDirectory, "inserts_cidades.sql");
+
+            Console.WriteLine($"Verificando arquivo: {cityJsonInput}");
+            if (!File.Exists(cityJsonInput))
+            {
+                throw new FileNotFoundException(
+                    $"[Cidades] ARQUIVO NÃO ENCONTRADO: {cityJsonInput}"
+                );
+            }
+            Console.WriteLine("Arquivo de Cidades encontrado. Processando...");
 
             await cityService.GenerateCityInsertsAsync(cityJsonInput, citySqlOutput);
             Console.WriteLine("---------------------------------");
@@ -39,6 +54,8 @@ public class Program
         {
             Console.WriteLine($"\n--- OCORREU UM ERRO GERAL ---");
             Console.WriteLine(ex.Message);
+            Console.WriteLine("\n--- Detalhes do Erro (StackTrace) ---");
+            Console.WriteLine(ex.StackTrace);
         }
     }
 }
