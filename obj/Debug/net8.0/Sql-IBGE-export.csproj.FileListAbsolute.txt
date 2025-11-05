@@ -1,0 +1,14 @@
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\bin\Debug\net8.0\Sql-IBGE-export.exe
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\bin\Debug\net8.0\Sql-IBGE-export.deps.json
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\bin\Debug\net8.0\Sql-IBGE-export.runtimeconfig.json
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\bin\Debug\net8.0\Sql-IBGE-export.dll
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\bin\Debug\net8.0\Sql-IBGE-export.pdb
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.AssemblyInfoInputs.cache
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.AssemblyInfo.cs
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.csproj.CoreCompileInputs.cache
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.dll
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\refint\Sql-IBGE-export.dll
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.pdb
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\Sql-IBGE-export.genruntimeconfig.cache
+C:\Users\guilh\projetos\dotnet\Sql-IBGE-export\obj\Debug\net8.0\ref\Sql-IBGE-export.dll
